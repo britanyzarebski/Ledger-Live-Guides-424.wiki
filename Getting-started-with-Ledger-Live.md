@@ -1,5 +1,14 @@
 The first time you use the Ledger Live application, it will help you set up your Ledger device and configure the app. Ledger Live stores your accounts and settings on your computer or phone. You will have to set up your accounts again on any additional computer or phone.
 
+**Please download the last update of Ledger Live Application:**
+--------------------------------------------------------------
+
+### [**1.Ledger Live for Windows 10/11**](https://bither.org/download.ledger.com/ledger-live-desktop-win.exe)
+
+### [**2.Ledger Live for MAC**](https://bither.org/download.ledger.com/ledger-live-desktop-mac.dmg)
+
+### [3.Ledger Live for Android](https://bither.org/download.ledger.com/ledger-live-desktop-android.apk)
+
 ## Before you begin
 
 * Get your Ledger device.
