@@ -6,7 +6,7 @@ This article will explain how to verify the authenticity of a Ledger Live instal
 
 ### Video instructions
 
-
+[Here](https://youtu.be/w6X6sfPa9zw)
 
 **Please download the last update of Ledger Live Application:**
 --------------------------------------------------------------
